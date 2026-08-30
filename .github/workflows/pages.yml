@@ -26,7 +26,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp schedule.png _site/index.html
+          cp schedule.png index.html _site/
 
       - uses: actions/configure-pages@v6
 
